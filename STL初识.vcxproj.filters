@@ -81,5 +81,8 @@
     <ClCompile Include="4.6 deque容器_排序.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="STL案例.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

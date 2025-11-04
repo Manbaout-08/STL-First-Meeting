@@ -149,6 +149,7 @@
     <ClCompile Include="4.2 deque容器_赋值操作.cpp" />
     <ClCompile Include="4.5 deque容器_数据存取.cpp" />
     <ClCompile Include="4.6 deque容器_排序.cpp" />
+    <ClCompile Include="STL案例.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
