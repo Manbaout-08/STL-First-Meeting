@@ -90,5 +90,8 @@
     <ClCompile Include="5.2 queue容器.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="6.1 list容器_构造函数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
