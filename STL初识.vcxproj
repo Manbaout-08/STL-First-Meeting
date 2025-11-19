@@ -153,6 +153,15 @@
     <ClCompile Include="5.2 queue容器.cpp" />
     <ClCompile Include="6.1 list容器_构造函数.cpp" />
     <ClCompile Include="6.2 list容器_赋值和交换.cpp" />
+    <ClCompile Include="6.3 list容器_大小操作.cpp" />
+    <ClCompile Include="6.4 list容器_删除与插入.cpp" />
+    <ClCompile Include="6.5 list容器_数据存取.cpp" />
+    <ClCompile Include="6.6 list容器_反转与排序.cpp" />
+    <ClCompile Include="6.7 list容器_排序案例.cpp" />
+    <ClCompile Include="7.1 set容器_构造和赋值.cpp" />
+    <ClCompile Include="7.2 set容器_大小与交换.cpp" />
+    <ClCompile Include="7.3 set容器_插入与删除.cpp" />
+    <ClCompile Include="7.4 set容器_查找与统计.cpp" />
     <ClCompile Include="STL案例.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
