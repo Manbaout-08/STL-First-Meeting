@@ -162,6 +162,10 @@
     <ClCompile Include="7.2 set容器_大小与交换.cpp" />
     <ClCompile Include="7.3 set容器_插入与删除.cpp" />
     <ClCompile Include="7.4 set容器_查找与统计.cpp" />
+    <ClCompile Include="7.5 set容器_set和multiset区别.cpp" />
+    <ClCompile Include="7.6 pair对组_对组的创建.cpp" />
+    <ClCompile Include="7.7 set容器_排序.cpp" />
+    <ClCompile Include="7.8 set容器_排序%28自定义数据类型%29.cpp" />
     <ClCompile Include="STL案例.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
