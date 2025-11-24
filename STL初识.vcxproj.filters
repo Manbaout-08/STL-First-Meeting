@@ -135,5 +135,17 @@
     <ClCompile Include="7.8 set容器_排序%28自定义数据类型%29.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="8.1 map容器_构造和赋值.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="8.2 map容器_大小和交换.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="8.3 map容器_插入和删除.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="8.4 map容器_查找与统计.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
