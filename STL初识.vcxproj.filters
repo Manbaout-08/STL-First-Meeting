@@ -147,5 +147,11 @@
     <ClCompile Include="8.4 map容器_查找与统计.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="8.5 map容器_排序.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="STL案例2.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

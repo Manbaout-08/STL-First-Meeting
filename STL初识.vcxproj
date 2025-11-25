@@ -170,7 +170,9 @@
     <ClCompile Include="8.2 map容器_大小和交换.cpp" />
     <ClCompile Include="8.3 map容器_插入和删除.cpp" />
     <ClCompile Include="8.4 map容器_查找与统计.cpp" />
+    <ClCompile Include="8.5 map容器_排序.cpp" />
     <ClCompile Include="STL案例.cpp" />
+    <ClCompile Include="STL案例2.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
